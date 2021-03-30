@@ -4,7 +4,7 @@ Welcome to the HDFView wiki!
 
 ## Build HDF4
 1. git clone https://github.com/hdfeos/hdf4
-2. ./configure --prefix=/tmp/hdf4 s --with-jpeg=/tmp/jpeg --disable-netcdf --disable-fortran --enable-hdf4-xdr --enable-java
+2. ./configure --prefix=/tmp/hdf4 --with-jpeg=/tmp/jpeg --disable-netcdf --disable-fortran --enable-hdf4-xdr --enable-java
 3. make && make install
 
 ## Build HDF5
