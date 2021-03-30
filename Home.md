@@ -1,6 +1,6 @@
 Welcome to the HDFView wiki!
 
-# Build and Run HDFView on Mac OS X Big Sur
+# How to Run HDFView on Mac OS X Big Sur
 
 ## Build HDF4
 1. git clone https://github.com/hdfeos/hdf4 && cd hdf4
@@ -12,7 +12,7 @@ Welcome to the HDFView wiki!
 2. ./autogen.sh && ./configure --prefix=/tmp/hdf5 --enable-java --enable-shared
 2. make && make install
 
-## Build HDFView and run
+## Build HDFView and Run
 1. git clone https://github.com/HDFGroup/HDFView && cd HDFView
 1. Edit build.properties
     1. Set `hdf.lib.dir = /tmp/hdf4`
