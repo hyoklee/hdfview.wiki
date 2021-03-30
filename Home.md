@@ -1,6 +1,6 @@
 Welcome to the HDFView wiki!
 
-# Build on Mac OS X Big Sur
+# Build and Run HDFView on Mac OS X Big Sur
 
 ## Build HDF4
 1. git clone https://github.com/hdfeos/hdf4 && cd hdf4
