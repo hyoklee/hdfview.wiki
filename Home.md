@@ -8,7 +8,7 @@ Welcome to the HDFView wiki!
 3. make && make install
 
 ## Build HDF5
-1. git clone https://github.com/HDFGroup/hdf52
+1. git clone https://github.com/HDFGroup/hdf5
 2. ./autogen.sh && ./configure --prefix=/tmp/hdf5 --enable-java
 2. make && make install
 
