@@ -1,5 +1,7 @@
 Welcome to the HDFView wiki!
 
+  This method is only tested on Intel Mac, _not M1_.
+
 # How to Run HDFView on Mac OS X Big Sur
 
 ## Build HDF4
