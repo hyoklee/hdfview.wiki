@@ -14,8 +14,8 @@ Welcome to the HDFView wiki!
 
 ## Build HDFView and run
 1. Edit build.properties
-  1. Set `hdf.lib.dir = /tmp/hdf4`
-  2. Set `hdf5.lib.dir = /tmp/hdf5`
+  a. Set `hdf.lib.dir = /tmp/hdf4`
+  b. Set `hdf5.lib.dir = /tmp/hdf5`
 2. brew install openjdk
   1. Adjust java setting according to `brew info java`.
 3. brew install ant
